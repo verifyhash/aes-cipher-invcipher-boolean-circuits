@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these flat AES Cipher and InvCipher Boolean circuits, please cite this release."
+title: "Flat AES-128, AES-192, and AES-256 Cipher and InvCipher Boolean Circuits (48 Zero-NOT Circuits, GD=138 Cipher / GD=156 InvCipher)"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/aes-cipher-invcipher-boolean-circuits"

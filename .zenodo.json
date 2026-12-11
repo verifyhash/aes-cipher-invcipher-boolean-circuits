@@ -1,0 +1,23 @@
+{
+  "title": "Flat AES-128, AES-192, and AES-256 Cipher and InvCipher Boolean Circuits (48 Zero-NOT Circuits, GD=138 Cipher / GD=156 InvCipher)",
+  "upload_type": "software",
+  "description": "<p>48 verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for FIPS 197 flat AES-128/192/256 Cipher and InvCipher (pre-expanded round keys). Strictly improves the best published per-metric values (#AND, #Gates, and GD across both Cipher and InvCipher, plus strictly lower AD=30/36/42 on InvCipher) of NIST usnistgov/Circuits aes-cipher/ and aes-invcipher/ (Sep 2026) and strictly dominates selected NIST rows (including the min-AND and AD=30/36/42 Cipher rows), using zero-depth parallel-XNOR NOT-elimination to reach GD=138/166/194 (Cipher) and GD=156/188/220 (InvCipher) with zero NOT gates.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AES",
+    "AES-128",
+    "AES-192",
+    "AES-256",
+    "Boolean circuit",
+    "AND-depth",
+    "NIST Circuits",
+    "MPC",
+    "FHE"
+  ],
+  "version": "1.0.0"
+}
